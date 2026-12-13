@@ -6,9 +6,10 @@
 
 La especificación OpenAPI y los artefactos iniciales de Postman proceden del taller de diseño del API REST de CLAB:
 
-- Repositorio: [GA-TL-04-FORM-Taller](https://github.com/JulianaEmanuel/GA-TL-04-FORM-Taller).
-- Revisión de referencia: [`3e6e62f`](https://github.com/JulianaEmanuel/GA-TL-04-FORM-Taller/tree/3e6e62f21adbffcb3fd55c0410f59504d12ffd98).
-- Incorporación al repositorio experimental: [`266e999`](https://github.com/BelindaTZ/GA-SUM-03-PE-U2-CLAB/commit/266e999).
+- Actividad de referencia: GA-TL-03 — Diseño y documentación del API REST con OpenAPI 3.
+- Repositorio histórico: [GA-TL-04-FORM-Taller](https://github.com/JulianaEmanuel/GA-TL-04-FORM-Taller).
+- Versión de referencia: [`3e6e62f`](https://github.com/JulianaEmanuel/GA-TL-04-FORM-Taller/tree/3e6e62f21adbffcb3fd55c0410f59504d12ffd98).
+- Incorporación al repositorio experimental: [`266e999`](https://github.com/BelindaTZ/GA-PE-U2-SUM-CLAB/commit/266e999).
 
 Se conserva el contrato OpenAPI original como referencia de diseño y trazabilidad. La colección Postman se adapta a las operaciones efectivamente implementadas y al despliegue contenerizado de la práctica experimental.
 

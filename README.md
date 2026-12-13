@@ -1,4 +1,4 @@
-# GA-SUM-03 / PE-U2 — CLAB
+# GA-PE-U2 — SUM — CLAB
 
 ## Práctica experimental de la Unidad 2
 
@@ -31,7 +31,7 @@ La práctica experimental implementa y conteneriza el microservicio de Reservas 
 | --- | --- |
 | Entrega 2 del PFC | [clab-pfc-7a](https://github.com/Danxxx777/clab-pfc-7a/tree/ac37b8b75d49fe70a456a1a2e7d5a0a78951697c) |
 | Taller de arquitectura | [GA-TL-02-FORM-Taller](https://github.com/JulianaEmanuel/GA-TL-02-FORM-Taller) |
-| Taller de diseño OpenAPI | [GA-TL-04-FORM-Taller](https://github.com/JulianaEmanuel/GA-TL-04-FORM-Taller/tree/3e6e62f21adbffcb3fd55c0410f59504d12ffd98) |
+| Taller de diseño OpenAPI (GA-TL-03) | [Repositorio del taller](https://github.com/JulianaEmanuel/GA-TL-04-FORM-Taller/tree/3e6e62f21adbffcb3fd55c0410f59504d12ffd98) |
 
 Se recuperaron los archivos de Maven Wrapper del PFC y los artefactos OpenAPI y Postman del taller preparatorio.
 
@@ -119,8 +119,8 @@ Los experimentos requieren Python y las dependencias descritas en sus respectivo
 ## 6. Preparación desde un clon limpio
 
 ```powershell
-git clone https://github.com/BelindaTZ/GA-SUM-03-PE-U2-CLAB.git
-cd GA-SUM-03-PE-U2-CLAB
+git clone https://github.com/BelindaTZ/GA-PE-U2-SUM-CLAB.git
+cd GA-PE-U2-SUM-CLAB
 ```
 
 Abrir Docker Desktop y verificar:
@@ -375,7 +375,7 @@ Después ejecutar las dos compilaciones restantes de pdfLaTeX.
 - [Evidencias de ejecución](evidencias/).
 - [Reparto de responsabilidades](REPARTO.md).
 - [Bitácora de trabajo](BITACORA.md).
-- [Historial de commits](https://github.com/BelindaTZ/GA-SUM-03-PE-U2-CLAB/commits/main/).
+- [Historial de commits](https://github.com/BelindaTZ/GA-PE-U2-SUM-CLAB/commits/main/).
 
 Los resultados y evidencias corresponden a las ejecuciones realizadas por los integrantes del equipo.
 
@@ -385,10 +385,10 @@ Los resultados y evidencias corresponden a las ejecuciones realizadas por los in
 
 ## 16. Entrega
 
-Repositorio público de la práctica:
+La entrega correspondiente a la actividad **GA-PE-U2 — SUM** se consolidó en el repositorio público del proyecto CLAB.
 
-https://github.com/BelindaTZ/GA-SUM-03-PE-U2-CLAB
+El documento de entrega para el SGA se elaboró en formato PDF de una sola página, incluyendo los datos identificativos del equipo y la URL completa del repositorio.
 
-El PDF identificativo para el SGA se prepara por separado y contiene los datos del equipo y la URL completa del repositorio.
-
-Fecha límite: 12 de diciembre de 2026, 23:59.
+- **Repositorio:** https://github.com/BelindaTZ/GA-PE-U2-SUM-CLAB
+- [Historial de commits](https://github.com/BelindaTZ/GA-PE-U2-SUM-CLAB/commits/main/).
+- [Informe técnico compilado](docs/main.pdf).

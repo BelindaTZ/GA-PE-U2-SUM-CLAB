@@ -27,7 +27,7 @@ Responsables: todos. Añadir una entrada por sesión real, sin inventar fechas, 
 - Problemas encontrados y solución:
   - No se dispone de un registro contemporáneo de incidencias durante esta sesión.
 - Evidencias o commits relacionados:
-  - [Commit inicial del repositorio](https://github.com/BelindaTZ/GA-SUM-03-PE-U2-CLAB/commit/49feb6f975373dee085bd63603c52794652a30f4).
+  - [Commit inicial del repositorio](https://github.com/BelindaTZ/GA-PE-U2-SUM-CLAB/commit/49feb6f975373dee085bd63603c52794652a30f4).
   - [Reparto de responsabilidades](REPARTO.md).
   - [Estructura del informe](docs/main.tex).
   - [README del proyecto](README.md).
@@ -135,7 +135,7 @@ Responsables: todos. Añadir una entrada por sesión real, sin inventar fechas, 
 - Evidencias o commits relacionados:
   - [README principal](README.md).
   - [Reparto de responsabilidades](REPARTO.md).
-  - [Configuración de integración (versión histórica)](https://github.com/BelindaTZ/GA-SUM-03-PE-U2-CLAB/blob/fcc202e1c2ef886104781d5a58203c7b6f24f55d/CONFIGURACION-PENDIENTE.md).  
+- [Registro histórico de configuración de integración](https://github.com/BelindaTZ/GA-PE-U2-SUM-CLAB/blob/fcc202e1c2ef886104781d5a58203c7b6f24f55d/CONFIGURACION-PENDIENTE.md).  
   - [Documentación del microservicio](src/servicio-reservas/README.md).
   - [Contexto del informe](docs/secciones/01-contexto.tex).
   - [Documento principal LaTeX](docs/main.tex).
@@ -363,7 +363,7 @@ Responsables: todos. Añadir una entrada por sesión real, sin inventar fechas, 
   - [Documentación técnica del microservicio](src/servicio-reservas/README.md).
   - [Documentación y validación del API](docs/api/README.md).
   - [Evidencias individuales](evidencias/belinda/).
-  - [Historial de commits](https://github.com/BelindaTZ/GA-SUM-03-PE-U2-CLAB/commits/main/).
+  - [Historial de commits](https://github.com/BelindaTZ/GA-PE-U2-SUM-CLAB/commits/main/).
   - Commit: `Consolidar aportes individuales y documentacion final del proyecto`.
 - Próximo paso: coordinación con los integrantes para la revisión grupal, consolidación de los resultados experimentales, video de respaldo, compilación definitiva del informe y preparación de la entrega en el SGA.
 
@@ -393,7 +393,7 @@ Responsables: todos. Añadir una entrada por sesión real, sin inventar fechas, 
 - Problemas encontrados y solución:
   - La tercera compilación de una sola etapa y su primer reintento fallaron al resolver dependencias de Maven Central. Se conservaron los intentos fallidos en los CSV originales y se completó la repetición con el mismo commit y una instancia aislada de PostgreSQL iniciada de nuevo. Se registraron las sumas SHA-256 de los archivos originales.
 - Evidencias o commits relacionados:
-  - [Datos originales y sumas SHA-256](https://github.com/BelindaTZ/GA-SUM-03-PE-U2-CLAB/commit/c239893).
+  - [Datos originales y sumas SHA-256](https://github.com/BelindaTZ/GA-PE-U2-SUM-CLAB/commit/c239893).
   - [Análisis final de B1](analysis/b1/resultados-final-20261210/resumen.md).
   - [Captura de tamaños](evidencias/juliana/b1-tamano-imagenes.png).
 - Próximo paso: revisión grupal del informe y preparación de la demostración.
@@ -411,3 +411,26 @@ Responsables: todos. Añadir una entrada por sesión real, sin inventar fechas, 
   - Se corrigieron desbordes en la sección del Compose y la mención incorrecta al servicio de Identidad en el protocolo.
 - Evidencias o commits relacionados: [análisis B2](analysis/b2/), [diagrama](docs/figuras/), [informe](docs/secciones/).
 - Próximo paso: compilación final del informe desde un clon limpio, verificación de los SHA de B1, B2 y B3 con el equipo, video y preparación de la demostración.
+
+## Sesión 20 — Consolidación final y cierre documental de la práctica experimental
+
+- Fecha y hora: 12/12/2026, 22:30 - 23:10.
+- Integrantes presentes: Belinda Toaquiza Zambrano.
+- Actividades realizadas:
+  - Actualización del código de la actividad conforme a la rúbrica vigente: GA-PE-U2 — SUM.
+  - Actualización de los enlaces del repositorio en la documentación general, la bitácora y las secciones del informe LaTeX, conservando los identificadores originales de los commits.
+  - Adecuación del documento de reparto de responsabilidades como registro de la organización inicial del equipo.
+  - Consolidación de la documentación general y de las instrucciones de compilación del informe técnico.
+  - Compilación definitiva del informe LaTeX con los datos identificativos y enlaces actualizados.
+- Problemas encontrados y solución:
+  - El cambio de denominación de la actividad y del repositorio generó inconsistencias en las referencias documentales. Se actualizaron los códigos y enlaces correspondientes sin modificar el historial de commits.
+  - Se identificaron elementos residuales de las plantillas iniciales en la documentación técnica. Se adecuó su contenido a la estructura definitiva de la práctica experimental.
+- Evidencias o commits relacionados:
+  - [README principal](README.md).
+  - [Reparto de responsabilidades](REPARTO.md).
+  - [Documentación del API](docs/api/README.md).
+  - [Instrucciones de compilación](docs/README.md).
+  - [Documento principal LaTeX](docs/main.tex).
+  - [Informe técnico compilado](docs/main.pdf).
+  - [Historial de commits](https://github.com/BelindaTZ/GA-PE-U2-SUM-CLAB/commits/main/).
+  - Próximo paso: ninguno. Cierre de la práctica experimental.

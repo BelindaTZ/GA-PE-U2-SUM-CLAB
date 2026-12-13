@@ -1,4 +1,10 @@
-# Reparto de trabajo — GA-SUM-03 / PE-U2
+# Distribución de responsabilidades — GA-PE-U2 — SUM
+
+Este documento registra la distribución inicial de responsabilidades entre los integrantes del equipo para el desarrollo de la práctica experimental de la Unidad 2 del proyecto CLAB.
+
+La asignación se estableció considerando los componentes de implementación, contenerización, experimentación, análisis de resultados y documentación técnica. Se conserva como registro de la organización del equipo y de la planificación que orientó la ejecución de la práctica.
+
+Los aportes individuales realizados se encuentran documentados en la bitácora, el historial de commits y la sección de contribuciones del informe técnico.
 
 | Integrante | Bloque | Entregables principales |
 |---|---|---|
