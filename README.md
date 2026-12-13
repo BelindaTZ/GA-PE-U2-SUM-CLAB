@@ -381,7 +381,7 @@ Los resultados y evidencias corresponden a las ejecuciones realizadas por los in
 
 ## 15. Video de respaldo
 
-**Pendiente de incorporación por el equipo:** enlace al video de 5 a 7 minutos con la participación de todos los integrantes, la demostración funcional y uno de los experimentos.
+[Ver el video de respaldo en YouTube](https://youtu.be/mKMnzz62rEY?si=PAIw_td7EVkOKggW).
 
 Responsable de consolidar el enlace: Nixon Piguave Montaño.
 
