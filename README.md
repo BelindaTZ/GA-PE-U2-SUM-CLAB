@@ -381,9 +381,7 @@ Los resultados y evidencias corresponden a las ejecuciones realizadas por los in
 
 ## 15. Video de respaldo
 
-[Ver el video de respaldo en YouTube](https://youtu.be/mKMnzz62rEY?si=PAIw_td7EVkOKggW).
-
-Responsable de consolidar el enlace: Nixon Piguave Montaño.
+<https://youtu.be/mKMnzz62rEY?si=PAIw_td7EVkOKggW>
 
 ## 16. Entrega
 
